@@ -9,4 +9,4 @@
 <li>Dark theme, no ads, no analytics, no account required.</li>
 </ul>
 <p>Data is read directly from the public SensorCommunity InfluxDB/Grafana API. Your sensor list and names are stored locally on your device only. Requires Android 9 (API 28) or newer and an internet connection.</p>
-<p>Source code: <a href="https://github.com/">GitHub</a> · License: MIT</p>
+<p>Source code: <a href="https://github.com/petersholekoff/SensorMonitor-Android">GitHub</a> · License: MIT</p>

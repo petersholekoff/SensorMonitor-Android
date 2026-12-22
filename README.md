@@ -14,3 +14,7 @@ Minimal Android 9+ app for visualizing SensorCommunity ESP8266 sensor data (temp
 export ANDROID_HOME=/path/to/android-sdk
 ./gradlew assembleRelease
 ```
+
+## Download
+
+Signed release APK: https://aimusicbattle.top/apps/SensorMonitor-release.apk
