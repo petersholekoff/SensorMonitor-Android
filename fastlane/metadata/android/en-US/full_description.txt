@@ -1,0 +1,12 @@
+<p><b>Sensor Monitor</b> is a simple, ad-free Android app for viewing data from your <a href="https://sensor.community/">SensorCommunity</a> ESP8266 sensors.</p>
+<p>Features:</p>
+<ul>
+<li>Save multiple sensors with your own names and numbers (the <code>esp8266-</code> prefix is added automatically).</li>
+<li>Show the latest temperature (°C), humidity (%) and pressure (hPa) at a glance.</li>
+<li>Native interactive charts with touch inspection for exact values and timestamps.</li>
+<li>Switchable time ranges: 6 hours, 24 hours, 7 days, 30 days, 6 months and 1 year.</li>
+<li>Automatic refresh every 5 minutes, plus manual refresh.</li>
+<li>Dark theme, no ads, no analytics, no account required.</li>
+</ul>
+<p>Data is read directly from the public SensorCommunity InfluxDB/Grafana API. Your sensor list and names are stored locally on your device only. Requires Android 9 (API 28) or newer and an internet connection.</p>
+<p>Source code: <a href="https://github.com/">GitHub</a> · License: MIT</p>
