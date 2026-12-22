@@ -17,4 +17,4 @@ export ANDROID_HOME=/path/to/android-sdk
 
 ## Download
 
-Signed release APK: https://aimusicbattle.top/apps/SensorMonitor-release.apk
+Signed release APK: https://github.com/petersholekoff/SensorMonitor-Android/releases/download/v1.0/SensorMonitor-release.apk
